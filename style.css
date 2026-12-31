@@ -8,15 +8,14 @@ body {
     height: 500px;
    perspective: 1500px;
    margin: 50px 0 50px 50%; 
-   background: rgb(177, 177, 207);
+   background: rgb(226, 221, 214);
 }
 
 .front, .back {
     position: absolute;
     width: 100%;
     height: 100%;
-    background: #b9f1ed;
-    border: 3px solid #dbbb8b;
+    background: #f3eee8;
     padding: 20px;
     backface-visibility: hidden;
     box-sizing: border-box;
@@ -26,9 +25,15 @@ body {
 
 }
 
+.front {
+    border-left: none;
+    background-image: url("https://user84405.na.imgto.link/public/20261231/b990ad3d8f55dbfc499e075c-image0.avif");
+}
+
 .back {
     transform: rotateY(180deg);
-    background: #ccf0ef;
+    background-image: url("https://user84405.na.imgto.link/public/20261231/f8a0b6090312bd8e6349480b-image0.avif");
+    border-right: none;
 }
 
 .pageturn {
@@ -49,10 +54,18 @@ h2 {
 }
 
 .img {
-    height: 403px;
+    width: 403px;
     object-fit: contain;
     margin-left: 40px;
+    margin-top: 28px;
 }
+
+
+.imgv2 {
+    width: 403px;
+    object-fit: contain;
+}
+
 
 pre {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
