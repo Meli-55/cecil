@@ -1,7 +1,11 @@
+body {
+    background-color: #ccc;
+}
+
 .book {
     position:relative;
     width: 450px;
-    height: 400px;
+    height: 500px;
    perspective: 1500px;
    margin: 50px 0 50px 50%; 
    background: rgb(177, 177, 207);
@@ -11,18 +15,20 @@
     position: absolute;
     width: 100%;
     height: 100%;
-    background: #705959;
-    border: 3px solid #ccc;
+    background: #b9f1ed;
+    border: 3px solid #dbbb8b;
     padding: 20px;
     backface-visibility: hidden;
     box-sizing: border-box;
+    justify-content: center;
+    flex-direction: column;
 
 
 }
 
 .back {
     transform: rotateY(180deg);
-    background: #999;
+    background: #ccf0ef;
 }
 
 .pageturn {
@@ -36,4 +42,20 @@
 
 .pageturn.turned {
     transform: rotateY(-180deg);
+}
+
+h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.img {
+    height: 403px;
+    object-fit: contain;
+    margin-left: 40px;
+}
+
+pre {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+   font-size: x-large;
+  text-align: center;
 }
