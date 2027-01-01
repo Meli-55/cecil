@@ -1,6 +1,6 @@
 # cecil
 
-ok this is my second project, called cecil!! 
+ok this is my second project, called cecil (as in , the voyage character)!! 
 
 i made this because i was getting annoyed with my other website (unpublished) and saw people talking to and about cecil in slack. so i was like lets take a break and work on something else.
  
